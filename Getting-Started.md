@@ -34,6 +34,14 @@ To begin developing for this project, you must follow these steps:
 
 ---
 
+**Making a Commit** 
+
+When you're ready to commit, make sure that you have followed the guidelines listed on this page.
+
+* NOTE: All client specific data such as preferences from both Visual Studio and Unreal Engine are already included in the .gitignore file. In case something is missing, or you are using a different IDE than Visual Studio, please make sure to exclude your client specific data. 
+
+---
+
 **Summary** 
 
 After you've cloned the repository and have a working version in UE4, when contributing, please make sure to stay organized and be clear with designs and documentation. Any contributions are appreciated!

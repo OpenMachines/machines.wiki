@@ -22,6 +22,6 @@ To begin developing for this project, you must follow these steps:
 
 * If you want to code in C++ for the project, you can simply get started by adding code through the UE4 editor. Please follow conventions and document your code.
 
-* If you're adding models to the project, please add models to their respective folders inside of the Models folder in the project (not to be confused with Meshes). Models of machines should be put in folders based on their categories which can be seen [here](https://help.github.com/articles/set-up-git/).
+* If you're adding models to the project, please add models to their respective folders inside of the Models folder in the project (not to be confused with Meshes). Models of machines should be put in folders based on their categories which can be seen [here](https://help.github.com/articles/set-up-git/). For example, Reaper models should be under the Aggressors/Reapers folder.
 
 

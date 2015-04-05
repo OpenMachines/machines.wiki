@@ -4,6 +4,6 @@ If you want to contribute C++ code or Blueprints to the project, you must be fam
 
 ---
 
-To begin developing in this repository, you must follow these steps:
-
-twefweafwfsdfs
+To begin developing for this project, you must follow these steps:
+1. Download git.
+2. Download Unreal Engine 4 from Epic Game's website [here](https://www.unrealengine.com/dashboard).

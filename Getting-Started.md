@@ -18,7 +18,7 @@ To begin developing for this project, you must follow these steps:
 
 ---
 
-**What now? **
+**What now?**
 
 To be continued...
 

@@ -14,4 +14,12 @@ To begin developing for this project, you must follow these steps:
 
 4. After your project has been created, close UE4 and your IDE, then clone this repository to the project folder. (If git does not allow you to clone the repository to that folder, just clone to a different folder with the same name as your project folder, and then merge the folders.)
 
-5.
+5. If all other steps have been properly completed, you should be able to open UE4 and have a working copy of the project in the UE4 editor. 
+
+---
+
+**What now? **
+
+To be continued...
+
+

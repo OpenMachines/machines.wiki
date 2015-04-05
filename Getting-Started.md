@@ -32,4 +32,8 @@ To begin developing for this project, you must follow these steps:
 
 * If you're adding models to the project, please add them to their respective folders inside the Models folder in the project (not to be confused with Meshes). Models of machines should be put in folders based on their categories which can be seen [here](https://help.github.com/articles/set-up-git/). For example, Reaper models should be under the Aggressors/Reapers folder.
 
-**Summary:** After you've cloned the repository properly and have a working version in UE4, please make sure to stay organized and be clear with designs and documentation. Any contributions are appreciated!
+---
+
+**Summary** 
+
+After you've cloned the repository properly and have a working version in UE4, please make sure to stay organized and be clear with designs and documentation. Any contributions are appreciated!

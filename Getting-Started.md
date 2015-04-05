@@ -1,0 +1,1 @@
+If you want to contribute C++ code or Blueprints to the project, you must be familiar with Unreal Engine 4. If you want to get started with learning about how to use Unreal Engine, you can follow [this link](https://wiki.unrealengine.com/Main_Page) to their wiki.

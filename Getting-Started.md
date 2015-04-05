@@ -4,4 +4,6 @@ If you want to contribute C++ code or Blueprints to the project, you must be fam
 
 ---
 
-To begin developing in this repository, you must follow these steps:\n t
+To begin developing in this repository, you must follow these steps:
+
+twefweafwfsdfs

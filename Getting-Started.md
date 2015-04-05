@@ -5,5 +5,7 @@ If you want to contribute C++ code or Blueprints to the project, you must be fam
 ---
 
 To begin developing for this project, you must follow these steps:
-1. Download git.
+1. Download [Git](http://git-scm.com/) or [Github client.](https://help.github.com/articles/set-up-git/).
 2. Download Unreal Engine 4 from Epic Game's website [here](https://www.unrealengine.com/dashboard).
+3. Create a new UE4 project by selecting the C++ tab, and then clicking on Basic Code. 
+4. After your project has been created, close UE4 and your IDE, then clone this repository to the project folder.

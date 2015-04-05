@@ -36,4 +36,4 @@ To begin developing for this project, you must follow these steps:
 
 **Summary** 
 
-After you've cloned the repository and have a working version in UE4, please make sure to stay organized and be clear with designs and documentation. Any contributions are appreciated!
+After you've cloned the repository and have a working version in UE4, when contributing, please make sure to stay organized and be clear with designs and documentation. Any contributions are appreciated!

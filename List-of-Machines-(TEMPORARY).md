@@ -92,13 +92,21 @@ This page is currently here to demonstrate the organization of machines that sho
 
     Bee Bomber - With B-Bomb 
 
+***
+
 **Spies**
+
+***
 
     Spy
 
     Advanced Spy
 
+***
+
 **Constructors**
+
+***
 
     Dozer constructor
 
@@ -108,7 +116,11 @@ This page is currently here to demonstrate the organization of machines that sho
 
     Titan Mek constructor
 
+***
+
 **Transporters**
+
+***
 
     Mule transporter
 
@@ -120,7 +132,11 @@ This page is currently here to demonstrate the organization of machines that sho
 
     Scavenger
 
+***
+
 **Researchers**
+
+***
 
     Technician
 
@@ -128,7 +144,11 @@ This page is currently here to demonstrate the organization of machines that sho
 
     Brainbox
 
+***
+
 **Armored Personnel Carriers (APCs)**
+
+***
 
     Shuttle APC
 
@@ -136,7 +156,11 @@ This page is currently here to demonstrate the organization of machines that sho
 
     Eagle APC
 
+***
+
 **Locators**
+
+***
 
     Locator
 

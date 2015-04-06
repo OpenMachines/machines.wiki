@@ -6,6 +6,8 @@ This page is currently here to demonstrate the organization of machines that sho
 
 **Aggressors**
 
+***
+
 **Grunts**
 
     Scout - With Bolter
@@ -54,7 +56,11 @@ This page is currently here to demonstrate the organization of machines that sho
 
     Gorilla - With Ground Punch And Oblivion Missile Launchers
 
+***
+
 **Administrators**
+
+***
 
 **Commanders**
 
@@ -95,7 +101,12 @@ The plasma Sting has a much greater range than the sting missile which makes thi
     Bee Bomber - With B-Bomb 
 
 The slow-moving Bee can cause devastation to undefended constructions and to packs of ground units without adequate ground-to-air combat potential. The B-Bomb is a projectile of supercharged plasma that must be held in a stasis field prior to launching, as any contact with solid matter will instantly create a detonation of concentric shock waves expanding to a radius of 40 meters. This wider spread of damage makes it ideal against closely-situated multiple units rather than single targets. The Bee's slow speed, low maneuverability and short weapon range leaves it vulnerable to counterattacks and it should therefore be deployed with caution in areas with strong enemy anti-aircraft capability.
-Spies
+
+***
+
+**Spies**
+
+***
 
 These units are small and fast, and are used to plant mines and steal research from enemy labs. When out of mines, they can resupply at any friendly Garrison structure.
 
@@ -103,8 +114,12 @@ These units are small and fast, and are used to plant mines and steal research f
     Advanced Spy
 
 This unit can plant more mines and steal research faster than its predecessor.
-Civilian Personnel
-Constructors
+
+***
+
+**Constructors**
+
+***
 
 Units that construct, deconstruct, repair, and capture structures.
 
@@ -113,7 +128,11 @@ Units that construct, deconstruct, repair, and capture structures.
     Mek constructor
     Titan Mek constructor
 
+***
+
 **Transporters**
+
+***
 
 Units that transfer or store BMUs.
 
@@ -123,7 +142,11 @@ Units that transfer or store BMUs.
     Rhino transporter
     Scavenger
 
+***
+
 **Researchers**
+
+***
 
 Units that research in labs, enabling the player to build new units and use new technology.
 
@@ -131,13 +154,21 @@ Units that research in labs, enabling the player to build new units and use new 
     Engineer
     Brainbox
 
+***
+
 **Armored Personnel Carriers (APCs)**
+
+***
 
     Shuttle APC
     Shark APC
     Eagle APC
 
+***
+
 **Locators**
+
+***
 
 Units that search for and mark mineral deposits.
 

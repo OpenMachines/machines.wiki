@@ -4,9 +4,7 @@ This page is currently here to demonstrate the organization of machines that sho
 
 ---
 
-**Agressors**
-
-***
+**Aggressors**
 
 **Grunts**
 
@@ -56,6 +54,8 @@ This page is currently here to demonstrate the organization of machines that sho
 
     Gorilla - With Ground Punch And Oblivion Missile Launchers
 
+**Administrators**
+
 **Commanders**
 
 When a Commander is included in a squad, the entire squad gains a "nightvision bonus", increasing their effectiveness during the night, and gaining target data from the Administrator itself.
@@ -81,8 +81,6 @@ Although a little more costly than the Commander, extra speed will be useful whe
     Judas Warlord - With Treachery And Sabre Missle Launcher
     Assassin Warlord - With Heavy Pulse Cannons
     Assassin Surgeon Warlord - With Supercharger And Heavy Pulse Cannon
-
-**Flying Units**
 
 The Wasp flying unit is able to traverse almost any terrain. This unit is also very versatile. It can be deployed with good effect against ground troops, enemy defensive positions or buildings. It also offers useful air support for the vulnerable Bee Bomber, and can indeed be used as an effective air-to-air interceptor against enemy Bee units. The Wasp's design sacrifices heavy armor for high maneuverability, making it vulnerable to concentrated fire from ground troops and especially from static ground-to-air missile emplacements.
 

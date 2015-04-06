@@ -82,11 +82,15 @@ The new Commandant unit employs eight legs for locomotion, allowing for faster t
 
 Although a little more costly than the Commander, extra speed will be useful when one wants to get to damaged units faster in order to heal them.
 
+**Warlords**
+
     Warlord - With Medium Range Missle Launchers
     Surgeon Warlord - With Supercharger And Sabre Missle Launcher
     Judas Warlord - With Treachery And Sabre Missle Launcher
     Assassin Warlord - With Heavy Pulse Cannons
     Assassin Surgeon Warlord - With Supercharger And Heavy Pulse Cannon
+
+**Airborne Units**
 
 The Wasp flying unit is able to traverse almost any terrain. This unit is also very versatile. It can be deployed with good effect against ground troops, enemy defensive positions or buildings. It also offers useful air support for the vulnerable Bee Bomber, and can indeed be used as an effective air-to-air interceptor against enemy Bee units. The Wasp's design sacrifices heavy armor for high maneuverability, making it vulnerable to concentrated fire from ground troops and especially from static ground-to-air missile emplacements.
 
@@ -102,11 +106,7 @@ The plasma Sting has a much greater range than the sting missile which makes thi
 
 The slow-moving Bee can cause devastation to undefended constructions and to packs of ground units without adequate ground-to-air combat potential. The B-Bomb is a projectile of supercharged plasma that must be held in a stasis field prior to launching, as any contact with solid matter will instantly create a detonation of concentric shock waves expanding to a radius of 40 meters. This wider spread of damage makes it ideal against closely-situated multiple units rather than single targets. The Bee's slow speed, low maneuverability and short weapon range leaves it vulnerable to counterattacks and it should therefore be deployed with caution in areas with strong enemy anti-aircraft capability.
 
-***
-
 **Spies**
-
-***
 
 These units are small and fast, and are used to plant mines and steal research from enemy labs. When out of mines, they can resupply at any friendly Garrison structure.
 
@@ -115,11 +115,7 @@ These units are small and fast, and are used to plant mines and steal research f
 
 This unit can plant more mines and steal research faster than its predecessor.
 
-***
-
 **Constructors**
-
-***
 
 Units that construct, deconstruct, repair, and capture structures.
 
@@ -128,11 +124,7 @@ Units that construct, deconstruct, repair, and capture structures.
     Mek constructor
     Titan Mek constructor
 
-***
-
 **Transporters**
-
-***
 
 Units that transfer or store BMUs.
 

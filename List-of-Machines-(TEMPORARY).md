@@ -1,6 +1,6 @@
 **This page will be moved to the wiredforwar.org wiki once it is running.**
 
-This page is currently here to demonstrate the organization of machines that should be taken into account when saving files in the Machines Remake directory. For example, a model for a "Reaper - With Auto Cannon" should be stored as follows: `Models/MilitaryUnits/Aggressors/Reapers`
+This page is currently here to demonstrate the organization of machines that should be taken into account when saving files in the Machines Remake directory. For example, a model for a "Reaper - With Auto Cannon" should be stored as follows: `Models/Aggressors/Reapers`
 
 ---
 

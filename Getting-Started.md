@@ -36,7 +36,7 @@ To begin developing for this project, you must follow these steps:
 
 **Making a Commit** 
 
-When you're ready to commit, make sure that you have followed the guidelines listed on this page regarding documentation and organization.
+When you're ready to commit your changes, make sure that you have followed the guidelines listed on this page regarding documentation and organization.
 
 * NOTE: All client specific data such as preferences from both Visual Studio and Unreal Engine are already included in the .gitignore file. In case something is missing, or you are using a different IDE than Visual Studio, please make sure to exclude your client specific data. 
 

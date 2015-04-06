@@ -30,7 +30,7 @@ To begin developing for this project, you must follow these steps:
 
 * It is suggested when using either Blueprints or C++ to design and document your concepts before getting started. This will keep systems organized and allow other contributors to understand the purpose of any features. 
 
-* If you're adding models to the project, please add them to their respective folders inside the Models folder in the project (not to be confused with Meshes). Models of machines should be put in folders based on their categories which can be seen [here](https://help.github.com/articles/set-up-git/). For example, Reaper models should be under the Aggressors/Reapers folder.
+* If you're adding models to the project, please add them to their respective folders inside the Models folder in the project (not to be confused with Meshes). Models of machines should be put in folders based on their categories which can be seen [here](https://github.com/OpenMachines/machines/wiki/List-of-Machines-%28TEMPORARY%29). For example, Reaper models should be under the Models/Aggressors/Reapers folder.
 
 * It is recommended that you become familiar with the UE4 terminology. A guide to do so is [located here](https://docs.unrealengine.com/latest/INT/GettingStarted/Terminology/index.html).
 

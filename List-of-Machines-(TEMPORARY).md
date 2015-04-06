@@ -1,4 +1,4 @@
-This page is currently here to demonstrate the organization of machines that should be taken into account when saving files in the Machines Remake directory. For example, a model for a "Reaper - With Auto Cannon" should be stored in Models/MilitaryUnits/Aggressors/Reapers.
+This page is currently here to demonstrate the organization of machines that should be taken into account when saving files in the Machines Remake directory. For example, a model for a "Reaper - With Auto Cannon" should be stored as follows: `Models/MilitaryUnits/Aggressors/Reapers`
 
 ---
 

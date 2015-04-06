@@ -22,7 +22,7 @@ To begin developing for this project, you must follow these steps:
 
 ---
 
-**What now?**
+**What Now?**
 
 * If you want to code in C++ for the project, you can simply get started by adding code through the UE4 editor. Please follow conventions and document your code. The purpose of all code should be clear. 
 

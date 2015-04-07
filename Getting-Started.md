@@ -26,7 +26,7 @@ To begin developing for this project, you must follow these steps:
 
 * If you want to code in C++ for the project, you can simply get started by adding code through the UE4 editor. Please follow conventions and document your code. The purpose of all code should be clear. 
 
-* If you want to work on the project using the Blueprints feature (visual programming) from UE4, make sure you stay organized and save blueprints in the Blueprints folder, under respective categories. Please use comments where applicable and be clear about the purpose of the Blueprint. 
+* If you want to work on the project using the Blueprints feature (visual programming) from UE4, make sure you stay organized and save blueprints in the Blueprints folder, under respective categories. Please use comments where applicable and be clear about the purpose of the Blueprint. Be very careful when using blueprints because they **CANNOT** be merged through git. If you are going to pull changes to a blueprint you were working on, make sure to back your copy up, and then add to the version you pulled.
 
 * It is suggested when using either Blueprints or C++ to design and document your concepts before getting started. This will keep systems organized and allow other contributors to understand the purpose of any features. 
 

@@ -8,8 +8,6 @@ If you want to contribute to the project, you must be familiar with UE4. If you 
 
 **Getting Started**
 
-`NOTE: Building UE4 from source is most often a better option than downloading it since Visual Studio's IntelliSense feature is very slow otherwise.`
-
 To begin developing for this project, you must follow these steps:
 
 1. Download [Git](http://git-scm.com/) or [Github client](https://help.github.com/articles/set-up-git/).

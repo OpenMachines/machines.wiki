@@ -20,6 +20,8 @@ To begin developing for this project, you must follow these steps:
 
 5. If all other steps have been properly completed, you should be able to open UE4 and have a working copy of the project in the UE4 editor. 
 
+6. Make sure to press the compile button before continuing.
+
 ---
 
 **What Now?**

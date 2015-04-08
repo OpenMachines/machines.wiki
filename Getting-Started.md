@@ -14,6 +14,8 @@ To begin developing for this project, you must follow these steps:
 
 2. Download Unreal Engine 4 from Epic Game's website [here](https://www.unrealengine.com/dashboard).
 
+NOTE: Building UE4 from source is most often a better option than downloading it since Visual Studio's IntelliSense feature is very slow otherwise.
+
 3. Create a new UE4 project by selecting the C++ tab, and then clicking on Basic Code. 
 
 4. After your project has been created, close UE4 and your IDE, then clone this repository to the project folder. (If git does not allow you to clone the repository to that folder, just clone to a different folder with the same name as your project folder, and then merge the folders.)

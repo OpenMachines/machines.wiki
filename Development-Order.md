@@ -3,6 +3,7 @@ This page shows a To-Do list for development of OpenMachines in order. These sho
 ***
 
 **Base Features**
+
 1. Camera Functions (Controls, Selection, Building placement)
 
 2. Unit Functions (State Machine for Commands, etc)

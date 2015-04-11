@@ -14,4 +14,4 @@ This page shows a To-Do list for development of OpenMachines in order. These sho
 
 **Advanced Features**
 
-1. Specific Units (Supplying unit pawn with machines and their stats)
+1. Specific Units (Supplying unit pawns with machines and their stats)

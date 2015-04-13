@@ -1,4 +1,4 @@
-Welcome to the Machines Remake wiki!
+Welcome to the OpenMachines wiki!
 
 ---
 

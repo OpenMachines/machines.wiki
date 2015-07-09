@@ -30,7 +30,7 @@ To begin developing for this project, you must follow these steps:
 
 * If you want to work on the project using the Blueprints feature (visual programming) from UE4, make sure you stay organized and save blueprints in the Blueprints folder, under respective categories. Please use comments where applicable and be clear about the purpose of the Blueprint. 
 
-* Be very careful when using blueprints because they **CANNOT** be merged through git. If you are going to pull changes to a blueprint you were working on, make sure to back your copy up, and then add to the version you pulled. **Also avoid deriving blueprints from custom classes** as they are incompatible with version control and cannot be moved from the project. This is due to the fact that they are based on C++ class references rather than the names of classes.
+* Be very careful when using blueprints because they **CANNOT** be merged through git. If you are going to pull changes to a blueprint you were working on, make sure to back your copy up, and then add to the version you pulled. ~~**Also avoid deriving blueprints from custom classes** as they are incompatible with version control and cannot be moved from the project. This is due to the fact that they are based on C++ class references rather than the names of classes.~~ (Solved AFAIK, notify if there is a problem.)
 
 * It is suggested when using either Blueprints or C++ to design and document your concepts before getting started. This will keep systems organized and allow other contributors to understand the purpose of any features. 
 
